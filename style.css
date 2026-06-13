@@ -10,137 +10,16 @@ body {
   height: 100%;
 }
 
-a {
-  text-decoration: none;
-  color: #f3f3f3;
-}
 
-li {
-  list-style: none;
-}
 
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 1rem 0;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
-}
-
-h6 {
-  font-size: 1rem;
-  text-align: center;
-  color: red;
-}
-.btn {
-  padding: 0.5rem 1rem;
-  border-radius: 5px;
-  background-color: black;
-  color: #f2f2f2;
-  cursor: pointer;
-  border: none;
-  outline: none;
-}
-header {
-  width: 100%;
-  position: fixed;
-  top: 0;
-  left: 0;
-  background-color: #f3f3f3;
-}
-
-.navBar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.navBar form{
-  display: flex;
-  gap: 10px;
-}
-.navBar form input {
-  width: 100%;
-  padding: 0.5rem 1rem;
-  border-radius: 5px;
-  border: none;
-  font-size: 16px;
-}
-
-.login .btn {
-  background-color: #424040;
-}
-main {
-  width: 100%;
-  background-color: #f2f2f2;
-}
-
-.students-cards {
-  margin-top: 6rem;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
+display: flex;
+justify-content: center;
+align-items: center;
 }
 
 
-
-.card {
-  padding: 1rem;
-  border-radius: 20px;
-  background: #f2f2f2;
-  background: linear-gradient(
-    197deg,
-    rgba(242, 242, 242, 1) 0%,
-    rgba(205, 225, 230, 1) 100%
-  );
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.card img {
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
-  object-fit: cover;
-}
-
-.student-details {
-  margin-top: 30px;
-}
-
-.student-details div {
-  display: flex;
-  gap: 10px;
-  justify-content: flex-start;
-  align-items: center;
-  padding: 0.5rem;
-}
-.student-details div p {
-  font-size: 1.2rem;
-  color: #666;
-}
-.student-details div span {
-  font-size: 1.1rem;
-  color: #010101;
-}
-
-@media (max-width: 768px) {
-  .navBar {
-    flex-direction: column;
-    gap: 1.2rem;
-  }
-
-  .login {
-    display: none;
-  }
-
-  .students-cards {
-    padding: 0 1rem;
-  }
-}
-
-@media (max-width: 520px) {
-  .card {
-    border-radius: 10px;
-  }
-}
